@@ -2,13 +2,13 @@
 
 Table of Contents
 
-[My topic title](# Usage of Calculator)
+[My topic title](#Usage-of-Calculator)
 
-[My topic subtitle](## Introduction)
+[My topic subtitle](##Introduction)
 
-[My topic subtitle](## Steps to open calculator)
+[My topic subtitle](##Steps-to-open-calculator)
 
-[My topic subtitle](## Addition operation)
+[My topic subtitle](##Addition-operation)
 
 # Usage of Calculator
 
