@@ -1,3 +1,9 @@
+
+
+Table of Contents
+
+
+
 # Usage of Calculator
 
 ## Introduction
